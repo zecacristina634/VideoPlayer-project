@@ -1,4 +1,4 @@
-# 🧸 StoryTime Canvas Player
+#  StoryTime Canvas Player
 
 Un player video interactiv creat de la zero exclusiv cu **Vanilla JavaScript** și **HTML5 Canvas**, gândit ca o mini-platformă prietenoasă dedicată poveștilor pentru copii ("Cățelușul și osul său", "Leul cel fricos" etc.). 
 
