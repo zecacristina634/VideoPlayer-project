@@ -1,0 +1,150 @@
+body{
+    /*stilizare fundal și font pagina*/
+    font-family: 'Patrick Hand', cursive;
+    font-size: 18px;
+    background-color: #121212;
+    color: #ffffff;
+    margin: 0;
+    padding: 20px;
+
+    /*centrare elemente in pagina*/
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes plutire {
+    /*realizăm animația titlului*/
+    0% {transform: translateY(0px);}
+    50% { transform: translateY(-10px);}
+    100% { transform: translateY(0px);}
+}
+
+.titlu{
+    /*stilizare titlu*/
+    font-size: 2em;
+    margin-bottom: 30px;
+    padding: 15px;
+    text-shadow: 2px 2px 0px #000;
+    text-align: center;
+    font-family: 'Patrick Hand', cursive;
+
+    background-image: linear-gradient(to right, #f6abd6, #2596be);
+    color: white;
+    background-clip: text;
+    -webkit-text-stroke: 10px transparent;
+
+    animation: plutire 3s ease-in-out infinite;
+}
+
+.main-container{
+    /*alinierea video-ului și playlistului unul lângă altul
+    și stilizare container*/
+    display: flex;
+    gap: 20px;
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.zona-video{
+    /*aliniere zona video în care se găsește canvas-ul*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+}
+
+#canvasVideo{
+    /*stilizare canvas*/
+    background-color: #000;
+    border: 1px solid #333;
+    cursor: pointer;
+}
+
+.zona-playlist{
+    /*setare dimensiune fixă pentru zona playlistului*/
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+h3{
+    margin-top: 0;
+    color: #f6abd6;
+    border-bottom: 2px solid #2596be;
+    padding-bottom: 10px;
+}
+
+button{
+    /*stilizare buton de ștergere*/
+    background-color: #f6abd6;
+    font-size: 16px;
+    color: black;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    width: 100%;
+}
+
+button:hover{
+    /*adăugare efect la trecerea cursorului peste buton*/
+    background-color: #d98dba;
+}
+
+input[type="file"]{
+    font-size: 14px;
+}
+
+label{
+    color: #2596be;
+}
+
+select{
+    padding: 5px;
+    width: 100%;
+    margin-bottom: 10px;
+    background-color: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+hr{
+    /*stilizare linia despărțitoare a secțiunilor paginii*/
+    border: 0;
+    border-top: 1px solid #f6abd6;
+    width: 100%;
+}
+
+/*stilizarea listei de filme*/
+#listaPlaylist{
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+    border: 1px solid #333;
+    max-height: 300px;
+    overflow-y: auto; /*apare bară de scroll dacă sunt multe filme*/
+}
+
+#listaPlaylist li{
+    padding: 12px;
+    border-bottom: 1px solid #333;
+    background-color: #301f29;
+    cursor: grab;
+    transition: background 0.2s;
+}
+
+#listaPlaylist li:hover{
+    background-color: #482f3e;
+}
+
+/*stilizarea în listă a filmului care rulează*/
+#listaPlaylist li.active{
+    background-color: #488598;
+    color: white;
+    font-weight: bold;
+    border-left: 5px solid #345f6d;
+}

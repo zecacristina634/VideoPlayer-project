@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Player Video</title>
+    <link rel="stylesheet" href="style.css">
+    <link https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1 class="titlu">Pregătește floricelele! E timpul pentru film!</h1>
+    <div class="main-container">
+        <div class="zona-video">
+            <canvas id="canvasVideo" width="720" height="405"></canvas>
+        </div>
+
+        <div class="zona-playlist">
+            <h3>Playlist Povești</h3>
+
+            <div class="playlist-controls">
+                <p>Adaugă fișier:</p>
+                <input type="file" id="btnUpload" multiple accept="video/*">
+                <br><br>
+                <button id="btnSterge">Șterge Film Selectat</button>
+            </div>
+            <br>
+            <hr>
+
+            <label><strong>Alege Efect Video:</strong></label>
+            <select id="listaEfecte">
+                <option value="normal">Normal (Fără efect)</option>
+                <option value="albnegru">Alb-Negru</option>
+                <option value="invers">Culori Inversate</option>
+            </select>
+
+            <ul id="listaPlaylist"></ul>
+        </div>
+    </div>
+
+    <video id="videoPlayer" style="display: none;" preload="auto"></video>
+    <video id="videoPreview" style="display: none;" muted></video>
+
+    <script src="main.js"></script>
+</body>
+</html>
